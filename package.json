@@ -4,6 +4,9 @@
   "description": "Backend API for Macho Halisi",
   "type": "module",
   "main": "dist/index.js",
+  "engines": {
+    "node": "24.x"
+  },
   "scripts": {
     "db:up": "docker compose up -d",
     "db:down": "docker compose down",
