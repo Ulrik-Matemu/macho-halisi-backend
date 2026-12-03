@@ -20,6 +20,9 @@ export function getMailer(): Transporter | null {
     host: env.EMAIL_SMTP_HOST,
     port: env.EMAIL_SMTP_PORT,
     secure: env.EMAIL_SMTP_PORT === 465,
+    // On STARTTLS ports (587/25) refuse to send credentials or mail in clear
+    // text if the server doesn't offer an upgrade, instead of silently downgrading.
+    requireTLS: env.EMAIL_SMTP_PORT !== 465,
     auth: { user, pass },
     connectionTimeout: 10_000,
     greetingTimeout: 10_000,
