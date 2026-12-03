@@ -1,0 +1,150 @@
+{
+  "name": "Oasis Residence",
+  "locationText": "Karatu, Arusha Region, Tanzania",
+  "type": "LODGE",
+  "serviceTier": "LUXURY",
+  "tagline": "Beyond the Safari Circuit, a Place to Arrive",
+  "description": "Oasis Residence is an intimate, privately owned retreat in the highlands of Karatu, at the gateway to Tanzania’s Northern Safari Circuit. Set among forested hillsides between the Ngorongoro Crater and Lake Manyara, it is a calm, personal place rather than a large safari lodge: seven private pool suites in thatch, stone and timber, shaped by local people, local craftsmanship and the quiet rhythm of everyday life in Karatu.\n\nEvery suite has its own terrace and private pool, and opens from a living area dressed in locally made art and natural materials. Choose a one-bedroom suite for two, or a two-bedroom suite for families and friends travelling together. Bathrooms are made for lingering, with a freestanding soaking tub, a double vanity, and both indoor and outdoor showers.\n\nBeyond the suites, the residence is a place to slow down. A secluded shared swimming pool, a dedicated massage room and a sauna sit among the trees, massages can be arranged in the privacy of your suite, and dinners are served poolside or on your own terrace as the evening cools.\n\nBecause Karatu sits between two great parks, Oasis Residence works equally well as a first night after Arusha, a base for the Ngorongoro Crater and Lake Manyara, a gentle launch pad towards the Serengeti, or a slow final stop before the journey home. Come for the Crater; stay for the stillness, the people and the long, unhurried evenings.\n\nOasis Residence is part of Lilac Tanzania Properties. For every room night booked, $5 goes to the Black Rhino Academy Scholarship Program, which supports students from the Karatu area with tuition, learning materials, school meals and boarding where needed, so that a stay here helps educate the next generation of the community around you.",
+  "amenities": [
+    "Private pool with every suite",
+    "Private terrace with direct access from the living area",
+    "Freestanding soaking tub",
+    "Indoor and outdoor showers",
+    "Double vanity",
+    "Television and coffee station",
+    "Minibar, fresh fruit and snacks",
+    "Locally crafted art throughout",
+    "In-suite dining",
+    "In-suite massage on request",
+    "Secluded shared swimming pool",
+    "Sauna and massage room"
+  ],
+  "spaces": [
+    {
+      "category": "ROOM",
+      "name": "Private Pool Suites",
+      "tagline": "Seven Suites, Each with Its Own Terrace and Pool",
+      "description": "Each of the seven suites is its own small residence, opening onto a private terrace and pool framed by forest. Inside, a living area with a coffee station, minibar, fresh fruit and snacks, a television and locally made art leads to a bedroom with panoramic windows over the trees.\n\nSuites come in one- and two-bedroom versions, so they suit couples seeking seclusion as well as families and friends travelling together. The bathroom is a room in its own right, with a freestanding soaking tub, a double vanity, and an indoor and an outdoor shower.",
+      "capacity": null,
+      "features": [
+        "Seven private pool suites",
+        "One- and two-bedroom suites",
+        "Private terrace and pool",
+        "Living area with direct terrace access",
+        "Coffee station, minibar, fresh fruit and snacks",
+        "Freestanding soaking tub",
+        "Double vanity",
+        "Indoor and outdoor showers"
+      ]
+    },
+    {
+      "category": "DINING",
+      "name": "Poolside & In-Suite Dining",
+      "tagline": "Dinner at Your Own Pace",
+      "description": "Meals at Oasis Residence follow the rhythm of the day rather than a fixed schedule. Enjoy poolside dinners as the light fades and the highland evening cools, take your meals privately on your own terrace, or have them served in the comfort of your suite.\n\nWith a restaurant and dining room on site, it is easy to share a long table with fellow travellers or keep the evening entirely to yourselves.",
+      "features": [
+        "Poolside dinners",
+        "In-suite and private-terrace dining",
+        "Restaurant and dining room"
+      ]
+    },
+    {
+      "category": "WELLNESS",
+      "name": "Shared Swimming Pool",
+      "description": "A secluded swimming pool sits among the trees, set apart from the suites and a welcome place to cool off after a day on safari or a morning on the road from Arusha.",
+      "features": [
+        "Secluded shared swimming pool",
+        "Terraced seating around the pool"
+      ]
+    },
+    {
+      "category": "WELLNESS",
+      "name": "Massage Room & Sauna",
+      "description": "A dedicated massage room and a sauna offer a quiet place to restore after long drives and early starts. Massage treatments can also be arranged in the privacy of your own suite, beside your pool.",
+      "features": [
+        "Dedicated massage room",
+        "Sauna",
+        "In-suite massage on request"
+      ]
+    }
+  ],
+  "nearbyPlaces": [
+    {
+      "name": "Lake Manyara National Park",
+      "description": "Only minutes away: groundwater forest, tree-climbing lions, birdlife and sweeping views from the Rift Valley escarpment. Ideal for a relaxed first or final day."
+    },
+    {
+      "name": "Ngorongoro Crater",
+      "description": "A short drive from Karatu. Leave early to be among the first vehicles on the crater floor, a UNESCO World Heritage Site of lion, elephant, buffalo, rhino and flamingo-filled lakes."
+    },
+    {
+      "name": "Tarangire National Park",
+      "description": "Easily reached from Karatu, with ancient baobabs and some of the largest elephant herds in northern Tanzania."
+    },
+    {
+      "name": "Lake Eyasi",
+      "description": "A cultural counterpoint to the parks, with encounters with the Hadzabe and Datoga communities and a very different landscape."
+    },
+    {
+      "name": "Serengeti National Park",
+      "description": "Well placed to begin or end a Serengeti journey, with the road north well connected from Karatu."
+    }
+  ],
+  "activities": [
+    {
+      "category": "SAFARI",
+      "name": "Ngorongoro Crater",
+      "description": "Descend into the crater for a full day of wildlife viewing, with an early departure and an unhurried return to your suite."
+    },
+    {
+      "category": "SAFARI",
+      "name": "Lake Manyara National Park",
+      "description": "A half- or full-day game drive through forest, floodplain and shoreline, only minutes from the residence."
+    },
+    {
+      "category": "SAFARI",
+      "name": "Tarangire National Park",
+      "description": "Baobab-studded landscapes and large elephant herds, easily reached from Karatu."
+    },
+    {
+      "category": "SAFARI",
+      "name": "Serengeti National Park",
+      "description": "Begin or end a Serengeti safari from Karatu, with the road north well connected."
+    },
+    {
+      "category": "CULTURE",
+      "name": "Lake Eyasi cultural encounters",
+      "description": "Meet the Hadzabe hunter-gatherers and Datoga blacksmiths, where arrangements permit, and learn about traditional ways of life."
+    },
+    {
+      "category": "WALK",
+      "name": "Lake Natron & volcanic landscapes",
+      "description": "Venture beyond the usual circuit to the soda lake of Natron and the volcanic scenery that surrounds it."
+    }
+  ],
+  "images": [
+    { "file": "aerial-suites.jpg", "altText": "A thatched Oasis Residence pool suite seen from above, set among the forested hillside of Karatu" },
+    { "file": "aerial-farmland.jpg", "altText": "Oasis Residence suites scattered across a green hillside in the Karatu highlands" },
+    { "file": "pool-terrace.jpg", "altText": "A private plunge pool and timber terrace overlooking the forest from an Oasis Residence suite" },
+    { "file": "stone-bath.jpg", "altText": "A carved stone bath on the timber deck of a suite, with the terrace and trees beyond" },
+    { "file": "bedroom-canopy.jpg", "altText": "A suite bedroom with a draped bed, striped rug and timber ceiling" },
+    { "file": "living-lounge.jpg", "altText": "A suite living room with terracotta floors, warm lighting and locally made art" },
+    { "file": "bedroom-pool-view.jpg", "altText": "A suite bed beside floor-to-ceiling windows looking onto the private pool and forest" },
+    { "file": "double-vanity.jpg", "altText": "A suite bathroom with a double vanity and a freestanding stone tub by the terrace doors" },
+    { "file": "deck-pool.jpg", "altText": "A timber deck with sun loungers beside a private pool above the forest canopy" },
+    { "file": "shared-pool.jpg", "altText": "The secluded shared swimming pool with terraced seating and views across the hills" },
+    { "file": "aerial-main-pool.jpg", "altText": "Oasis Residence's swimming pool and main building seen from above, surrounded by trees" },
+    { "file": "restaurant.jpg", "altText": "The restaurant at Oasis Residence, with long timber tables and tall windows onto the forest" },
+    { "file": "restaurant-grill.jpg", "altText": "The dining room at Oasis Residence set with plates and glassware beneath a colourful elephant painting" },
+    { "file": "living-balcony.jpg", "altText": "A suite living area opening through glass doors onto the private terrace" },
+    { "file": "living-artwork.jpg", "altText": "A suite living room dressed in locally made art, terracotta floors and a striped rug" },
+    { "file": "living-interior.jpg", "altText": "The living room of a suite with a timber ceiling, artwork and soft lamplight" },
+    { "file": "bathroom-split.jpg", "altText": "A suite bathroom with an indoor shower and a glimpse of the outdoor stone shower" },
+    { "file": "rain-shower.jpg", "altText": "The outdoor rain shower of a suite, enclosed by a natural stone wall" },
+    { "file": "freestanding-tub.jpg", "altText": "A freestanding stone soaking tub opening onto a timber deck among the trees" },
+    { "file": "coffee-station.jpg", "altText": "A suite coffee station with a tray of fruit on a carved timber cabinet" },
+    { "file": "bedroom-pool-glimpse.jpg", "altText": "A suite bedroom with a view through sliding doors to the private pool" },
+    { "file": "aerial-pool.jpg", "altText": "A thatched suite and its private pool seen from directly above" },
+    { "file": "wine-by-pool.jpg", "altText": "A bottle of wine on a terrace table beside a private pool above the forest" }
+  ]
+}
