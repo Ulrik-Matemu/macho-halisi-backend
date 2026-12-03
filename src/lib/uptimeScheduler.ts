@@ -83,7 +83,7 @@ let running = false;
 /** Starts the 5-minute checker when UPTIME_SITE_URL is configured. Returns whether it started. */
 export function startUptimeScheduler(): boolean {
   const siteUrl = env.UPTIME_SITE_URL;
-  const apiUrl = env.UPTIME_API_URL ?? process.env.RENDER_EXTERNAL_URL ?? `http://localhost:${env.PORT}`;
+  const apiUrl = env.UPTIME_API_URL ?? process.env.RENDER_EXTERNAL_URL ?? `http://127.0.0.1:${env.PORT}`;
   if (!siteUrl || timer) return false;
 
   const tick = async () => {

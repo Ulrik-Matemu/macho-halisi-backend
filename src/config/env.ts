@@ -7,6 +7,10 @@ const optionalString = z.preprocess((v) => (v === "" ? undefined : v), z.string(
 
 const envSchema = z.object({
   PORT: z.coerce.number().default(4000),
+  // Interface to bind. Loopback by default so the API is reachable only through
+  // the reverse proxy on the same machine. Set HOST=0.0.0.0 on platforms that
+  // route to the container's external interface (Render, Docker).
+  HOST: z.string().min(1).default("127.0.0.1"),
   NODE_ENV: z.enum(["development", "production", "test"]).default("development"),
   DB_HOST: z.string().min(1),
   DB_PORT: z.coerce.number().default(5433),
