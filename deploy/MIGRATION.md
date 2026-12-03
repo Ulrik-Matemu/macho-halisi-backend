@@ -61,7 +61,12 @@ nano /etc/macho-halisi/api.env     # fill in every <...>; generate secrets with:
    scp macho-old.dump <user>@<server-ip>:/tmp/
    sudo -u postgres pg_restore --no-owner --role=macho -d macho_halisi /tmp/macho-old.dump
    ```
-   If the source is empty/new, skip this and let `deploy.sh` create the schema, then run `npm run seed:admin` and `npm run seed:client-packages`.
+   If the source is empty/new, skip this and let `deploy.sh` create the schema, then seed as the service user (sudo ignores `--preserve-env` here, so load the env inside the shell):
+   ```bash
+   sudo -u machohalisi bash -c 'cd /opt/macho-halisi/backend && set -a && . /etc/macho-halisi/api.env && set +a \
+     && npx tsx scripts/seed-admin.ts && npx tsx scripts/seed-client-packages.ts \
+     && npx tsx scripts/seed-oasis-residence.ts --publish && npx tsx scripts/seed-kudu-lodge.ts --tier=MID_RANGE'
+   ```
 4. **Verify row counts** match the old DB:
    ```bash
    sudo -u postgres psql macho_halisi -c "select 'users',count(*) from users union all select 'itineraries',count(*) from itineraries union all select 'enquiries',count(*) from enquiries;"
@@ -91,7 +96,10 @@ Updating later: rsync new code, then `bash deploy/deploy.sh`.
 
 **Backups** (the old host's backups no longer exist after cut-over):
 ```bash
-echo '15 2 * * * postgres /opt/macho-halisi/backend/deploy/backup-db.sh' > /etc/cron.d/macho-halisi-backup
+# /opt/macho-halisi is 750 (service user only), so the postgres user can't run
+# the script from there — install a root-owned copy first.
+install -m 755 /opt/macho-halisi/backend/deploy/backup-db.sh /usr/local/bin/macho-halisi-backup-db.sh
+echo '15 2 * * * postgres /usr/local/bin/macho-halisi-backup-db.sh' > /etc/cron.d/macho-halisi-backup
 ```
 Also copy `/var/backups/macho-halisi` off the server (second machine, Backblaze/S3 via `rclone`) and **do one test restore** into a scratch DB before relying on it.
 
