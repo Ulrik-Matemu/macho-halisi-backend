@@ -51,10 +51,12 @@ const envSchema = z.object({
   EMAIL_PASSWORD_FOR_ENQUIRIES: optionalString,
   EMAIL_SMTP_HOST: optionalString.pipe(z.string().optional()).default("mail.twt.co.tz"),
   EMAIL_SMTP_PORT: z.coerce.number().default(465),
-  // Comma-separated recipients of new-enquiry alerts. Test inbox plus the
-  // company address for now.
+  // Comma-separated recipients of new-enquiry alerts. Defaults to the
+  // company inbox only; add extra recipients (e.g. a test inbox) via the
+  // environment rather than in code, so guest data never goes to a personal
+  // address by accident.
   ENQUIRY_NOTIFY_TO: optionalString
-    .default("ulrikjosephat@gmail.com,info@machohalisi.com")
+    .default("info@machohalisi.com")
     .transform((val) => (val ?? "").split(",").map((s) => s.trim()).filter(Boolean))
     .pipe(z.array(z.string().email()).min(1, "ENQUIRY_NOTIFY_TO must contain at least one valid email")),
 });
